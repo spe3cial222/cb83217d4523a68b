@@ -1,0 +1,370 @@
+[Script Info]
+Title: English (US)
+Original Script: rakuteninc  [http://www.crunchyroll.com/user/rakuteninc]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashback italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: flashbackitalicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: overlaptop,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap italics,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: sign_generic,Arial,20,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0010,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:01.97,0:00:05.48,Default,Nao,0000,0000,0000,,Thank goodness I found someone I know!
+Dialogue: 0,0:00:05.48,0:00:07.15,Default,Rika,0000,0000,0000,,Y-You're...
+Dialogue: 0,0:00:08.99,0:00:13.92,Default,Nao,0000,0000,0000,,I moved to Tokyo today, \Nbut I can't find where I live!
+Dialogue: 0,0:00:13.92,0:00:16.43,Default,Nao,0000,0000,0000,,The streets are too complicated!
+Dialogue: 0,0:00:16.43,0:00:19.18,Default,Rika,0000,0000,0000,,Yes, Tokyo's streets are challenging.
+Dialogue: 0,0:00:19.18,0:00:20.96,Default,Rika,0000,0000,0000,,Do you know the address?
+Dialogue: 0,0:00:22.82,0:00:24.00,Default,Nao,0000,0000,0000,,This is it!
+Dialogue: 0,0:00:24.82,0:00:28.76,Default,Rika,0000,0000,0000,,Sumida, Hikifune, 2-1...
+Dialogue: 0,0:00:28.76,0:00:29.62,Default,Rika,0000,0000,0000,,Huh?!
+Dialogue: 0,0:00:30.51,0:00:36.39,Default,Nao,0000,0000,0000,,What?! My apartment is in the \Nbuilding next door to yours?!
+Dialogue: 0,0:00:36.39,0:00:38.09,Default,Rika,0000,0000,0000,,So it seems.
+Dialogue: 0,0:00:38.09,0:00:39.61,Default,Nao,0000,0000,0000,,Wow!
+Dialogue: 0,0:00:39.61,0:00:42.36,Default,Nao,0000,0000,0000,,Rika-san, what a nice building you live in!
+Dialogue: 0,0:00:42.36,0:00:43.85,Default,Rika,0000,0000,0000,,It's average.
+Dialogue: 0,0:00:43.85,0:00:47.30,Default,Nao,0000,0000,0000,,Thank you, you saved me!
+Dialogue: 0,0:00:47.30,0:00:48.78,Default,Rika,0000,0000,0000,,No problem.
+Dialogue: 0,0:00:48.78,0:00:51.61,Default,Nao,0000,0000,0000,,This is the workshop where I work.
+Dialogue: 0,0:00:51.61,0:00:53.48,Default,Nao,0000,0000,0000,,Please come by, if you like.
+Dialogue: 0,0:00:53.96,0:00:55.13,Default,Rika,0000,0000,0000,,Right.
+Dialogue: 0,0:00:56.41,0:01:00.96,sign_generic,text (top),0000,0000,0000,,{\b1\fnTimes New Roman\bord0\c&H1A3A4E&\fs15\pos(333,71)\frz356.5\frx12\fry358}A Hands-On Glass School
+Dialogue: 0,0:00:56.41,0:01:00.96,sign_generic,text (middle),0000,0000,0000,,{\b1\fnTimes New Roman\bord0\c&H1A3A4E&\frz356.1\frx2\fry356\pos(322,124.333)}Comet Glass Studio
+Dialogue: 0,0:00:56.41,0:01:00.96,sign_generic,text (bottom),0000,0000,0000,,{\b1\fnTimes New Roman\bord0\c&H1A3A4E&\fs12\frx16\fry354\frz356\pos(373,218)}Sumida, Tokyo
+Dialogue: 0,0:00:56.96,0:00:59.98,Default,Rika,0000,0000,0000,,Comet Glass Studio...
+Dialogue: 0,0:02:31.51,0:02:34.76,sign_generic,text,0000,0000,0000,,{\fnGeorgia\b1\blur2\an7\bord1.5\3c&HEFEEEA&\fade(500,1)\pos(248.196,283.644)}Can I Come Over to Your Place?
+Dialogue: 0,0:02:34.76,0:02:37.37,italics,Rika,0000,0000,0000,,She was so cheerful.
+Dialogue: 0,0:02:37.37,0:02:38.28,Default,Takuya,0000,0000,0000,,So...
+Dialogue: 0,0:02:39.01,0:02:41.39,Default,Takuya,0000,0000,0000,,I've got to go do some out-of-office work.
+Dialogue: 0,0:02:41.39,0:02:42.93,italics,Rika,0000,0000,0000,,Oh yeah.
+Dialogue: 0,0:02:42.93,0:02:46.06,italics,Rika,0000,0000,0000,,Maybe I should tell Ohara-kun \NI ran into Miyama-san.
+Dialogue: 0,0:02:46.88,0:02:48.06,italics,Rika,0000,0000,0000,,Or not.
+Dialogue: 0,0:02:48.06,0:02:50.52,italics,Rika,0000,0000,0000,,I'm sure he knows by now anyway.
+Dialogue: 0,0:03:07.08,0:03:09.84,sign_generic,text (top),0000,0000,0000,,{\b1\fnTimes New Roman\bord0\frz8.129\c&H1A3A4E&\fs15\pos(298,66)}A Hands-On Glass School
+Dialogue: 0,0:03:07.08,0:03:09.84,sign_generic,text (middle),0000,0000,0000,,{\b1\fnTimes New Roman\bord0\frz8.129\c&H1A3A4E&\pos(307,116)}Comet Glass Studio
+Dialogue: 0,0:03:07.08,0:03:09.84,sign_generic,text (bottom),0000,0000,0000,,{\b1\fnTimes New Roman\bord0\frz8.129\c&H1A3A4E&\fs12\pos(383,197)}Sumida, Tokyo
+Dialogue: 0,0:03:07.46,0:03:09.84,italics,Rika,0000,0000,0000,,A glassmaker, huh?
+Dialogue: 0,0:03:17.23,0:03:19.72,italics,Rika,0000,0000,0000,,I wonder what kind of person Miyama-san is.
+Dialogue: 0,0:03:30.40,0:03:33.23,sign_generic,text,0000,0000,0000,,{\bord1\fs35\b1\fnTimes New Roman\3c&H9ABBD1&\c&HE5F4FC&\move(320,178,320,-5)}Comet
+Dialogue: 0,0:03:30.40,0:03:33.90,Default,Rika,0000,0000,0000,,Oh, so this place is a glass workshop.
+Dialogue: 0,0:03:43.17,0:03:44.17,Default,Nao,0000,0000,0000,,Master!
+Dialogue: 0,0:03:44.75,0:03:45.78,Default,Nao,0000,0000,0000,,Here goes.
+Dialogue: 0,0:03:57.43,0:03:58.97,Default,Hoshi,0000,0000,0000,,Pick up the pace.
+Dialogue: 0,0:03:58.97,0:04:00.40,Default,Nao,0000,0000,0000,,R-Right.
+Dialogue: 0,0:05:08.83,0:05:10.21,Default,Nao,0000,0000,0000,,Yeah!
+Dialogue: 0,0:05:14.21,0:05:16.62,Default,Hoshi,0000,0000,0000,,Still not good enough.
+Dialogue: 0,0:05:16.62,0:05:18.20,Default,Nao,0000,0000,0000,,Awww!
+Dialogue: 0,0:05:18.20,0:05:20.42,italics,Rika,0000,0000,0000,,Talk about tense.
+Dialogue: 0,0:05:20.42,0:05:23.14,sign_generic,text,0000,0000,0000,,{\b1\bord1\fnTimes New Roman\fs25\3c&H98A4B0&\c&HF2F4FF&\frz341.2\frx18\fry46\pos(305,54)}Comet
+Dialogue: 0,0:05:23.14,0:05:24.47,Default,Nao,0000,0000,0000,,Rika-san!
+Dialogue: 0,0:05:25.33,0:05:27.42,Default,Nao,0000,0000,0000,,You stopped by!
+Dialogue: 0,0:05:27.42,0:05:30.09,Default,Nao,0000,0000,0000,,You should've said hi!
+Dialogue: 0,0:05:30.09,0:05:33.31,Default,Rika,0000,0000,0000,,Oh, um. I thought it would distract you.
+Dialogue: 0,0:05:33.31,0:05:35.15,Default,Nao,0000,0000,0000,,Not at all!
+Dialogue: 0,0:05:35.15,0:05:39.15,Default,Nao,0000,0000,0000,,Oh, I know. Want to have \Na drinking party later on?
+Dialogue: 0,0:05:39.71,0:05:41.78,Default,Rika,0000,0000,0000,,Drinking party? No, I—
+Dialogue: 0,0:05:41.78,0:05:45.13,Default,Nao,0000,0000,0000,,Listen, can we do it at your place?
+Dialogue: 0,0:05:45.13,0:05:47.03,Default,Nao,0000,0000,0000,,Let's drink up together!
+Dialogue: 0,0:05:47.36,0:05:50.66,Default,Rika,0000,0000,0000,,My place? I've never had anyone over.
+Dialogue: 0,0:05:50.66,0:05:53.92,Default,Nao,0000,0000,0000,,I've been wanting to talk with you.
+Dialogue: 0,0:05:54.27,0:05:57.34,Default,Nao,0000,0000,0000,,Oh! I'll bring some Kumamoto goodies with me!
+Dialogue: 0,0:05:57.34,0:05:58.82,Default,Rika,0000,0000,0000,,Uh, no...
+Dialogue: 0,0:05:58.82,0:06:00.17,Default,Nao,0000,0000,0000,,Please!
+Dialogue: 0,0:06:00.64,0:06:04.89,Default,Nao,0000,0000,0000,,I've never been in a big city \Nlike this! I'm so anxious!
+Dialogue: 0,0:06:06.50,0:06:10.60,Default,Rika,0000,0000,0000,,Well, as long as I have time to clean first.
+Dialogue: 0,0:06:11.52,0:06:13.28,Default,Nao,0000,0000,0000,,Yay!
+Dialogue: 0,0:06:13.28,0:06:15.62,Default,Nao,0000,0000,0000,,I'll bring some mustard lotus root.
+Dialogue: 0,0:06:18.84,0:06:20.82,Default,Nao,0000,0000,0000,,Cheers!
+Dialogue: 0,0:06:23.07,0:06:24.68,Default,Nao,0000,0000,0000,,Good stuff!
+Dialogue: 0,0:06:24.68,0:06:26.34,italics,Rika,0000,0000,0000,,Such power...
+Dialogue: 0,0:06:28.77,0:06:31.67,Default,Nao,0000,0000,0000,,So, this is your apartment, huh?
+Dialogue: 0,0:06:31.67,0:06:34.42,italics,Rika,0000,0000,0000,,I've never let anyone into my apartment.
+Dialogue: 0,0:06:33.61,0:06:35.04,top,Nao,0000,0000,0000,,Wow!
+Dialogue: 0,0:06:34.42,0:06:36.25,italics,Rika,0000,0000,0000,,It feels so unusual.
+Dialogue: 0,0:06:35.04,0:06:36.63,top,Nao,0000,0000,0000,,Look at all the stones!
+Dialogue: 0,0:06:36.63,0:06:40.41,Default,Nao,0000,0000,0000,,Do you remember how I said \NI'd like you to be my friend?
+Dialogue: 0,0:06:41.17,0:06:45.38,Default,Nao,0000,0000,0000,,And then I run into you the day \NI move to Tokyo! Talk about fate!
+Dialogue: 0,0:06:45.84,0:06:49.72,Default,Nao,0000,0000,0000,,Let's party hard today!
+Dialogue: 0,0:06:49.72,0:06:51.26,Default,Rika,0000,0000,0000,,So much beer.
+Dialogue: 0,0:06:51.26,0:06:52.71,italics,Rika,0000,0000,0000,,Is this the Kyushu way?!
+Dialogue: 0,0:06:52.71,0:06:56.05,Default,Nao,0000,0000,0000,,I made these beer glasses.
+Dialogue: 0,0:06:56.05,0:06:57.60,Default,Rika,0000,0000,0000,,That's impressive.
+Dialogue: 0,0:06:58.12,0:07:01.82,Default,Rika,0000,0000,0000,,They're curious colors, sort of blue and green.
+Dialogue: 0,0:07:01.82,0:07:03.38,Default,Nao,0000,0000,0000,,You get it, huh?
+Dialogue: 0,0:07:03.38,0:07:05.86,Default,Nao,0000,0000,0000,,There's stone blended into this.
+Dialogue: 0,0:07:06.17,0:07:07.72,Default,Rika,0000,0000,0000,,Stone?
+Dialogue: 0,0:07:08.05,0:07:10.33,Default,Nao,0000,0000,0000,,That's right. Stones from Aso.
+Dialogue: 0,0:07:14.67,0:07:19.13,Default,Nao,0000,0000,0000,,When I was young, I spent nearly all \Nmy playtime at mountains and rivers.
+Dialogue: 0,0:07:19.71,0:07:21.75,Default,Nao,0000,0000,0000,,There was nowhere else to play,
+Dialogue: 0,0:07:22.19,0:07:24.33,Default,Nao,0000,0000,0000,,and I was fearless.
+Dialogue: 0,0:07:24.33,0:07:27.07,Default,Nao,0000,0000,0000,,I'd see how far upstream \NI could follow a brook.
+Dialogue: 0,0:07:29.42,0:07:35.14,Default,Nao,0000,0000,0000,,And that was the only way you could \Nget to this one swimming hole.
+Dialogue: 0,0:07:42.27,0:07:44.37,Default,Nao,0000,0000,0000,,It was my little hideout.
+Dialogue: 0,0:07:44.37,0:07:48.04,Default,Nao,0000,0000,0000,,I used to spend lots of time there \Nafter school let out.
+Dialogue: 0,0:07:48.72,0:07:50.09,Default,Rika,0000,0000,0000,,That sounds nice.
+Dialogue: 0,0:07:50.42,0:07:54.08,Default,Rika,0000,0000,0000,,Sounds like the kind of place \NTotoro might show up.
+Dialogue: 0,0:07:54.08,0:07:55.78,Default,Nao,0000,0000,0000,,For reals!
+Dialogue: 0,0:07:56.79,0:08:00.54,Default,Nao,0000,0000,0000,,But it was grey herons \Nthat showed up, not Totoro.
+Dialogue: 0,0:08:01.33,0:08:05.17,Default,Nao,0000,0000,0000,,You hear all sorts of sounds \Nwhen you're there.
+Dialogue: 0,0:08:05.17,0:08:07.66,Default,Nao,0000,0000,0000,,The water in the river, birds calling.
+Dialogue: 0,0:08:07.66,0:08:09.89,Default,Nao,0000,0000,0000,,The leaves swaying on the trees.
+Dialogue: 0,0:08:11.26,0:08:15.35,Default,Nao,0000,0000,0000,,My glass uses stones from \Nthat mountain stream.
+Dialogue: 0,0:08:15.35,0:08:18.85,Default,Rika,0000,0000,0000,,Is that so? It really is pretty.
+Dialogue: 0,0:08:18.85,0:08:21.09,Default,Nao,0000,0000,0000,,I still have a long way to go.
+Dialogue: 0,0:08:21.60,0:08:24.11,Default,Nao,0000,0000,0000,,The glass won't do what I want it to.
+Dialogue: 0,0:08:24.78,0:08:27.59,Default,Nao,0000,0000,0000,,My witch of a teacher is always mad.
+Dialogue: 0,0:08:27.59,0:08:29.95,Default,Nao,0000,0000,0000,,I have no idea which way to go.
+Dialogue: 0,0:08:29.95,0:08:36.08,sign_generic,text,0000,0000,0000,,{\b1\fs10\pos(108,274)\frz350.2\frx24\fry38\3c&HE5E9E2&\c&H422D69&}Bic Ice
+Dialogue: 0,0:08:30.48,0:08:33.41,Default,Nao,0000,0000,0000,,It's been nothing but frustration since day one.
+Dialogue: 0,0:08:34.53,0:08:36.08,Default,Nao,0000,0000,0000,,But what can ya do!
+Dialogue: 0,0:08:36.08,0:08:38.54,Default,Nao,0000,0000,0000,,I'm here for training, 'cause I suck!
+Dialogue: 0,0:08:40.39,0:08:42.79,italics,Rika,0000,0000,0000,,She really is a cheerful girl.
+Dialogue: 0,0:08:43.07,0:08:45.97,italics,Rika,0000,0000,0000,,And very cute, as I noticed in Aso.
+Dialogue: 0,0:08:46.38,0:08:49.95,Default,Nao,0000,0000,0000,,Did anythin' irritate you today, Rika-san?
+Dialogue: 0,0:08:50.38,0:08:54.19,Default,Nao,0000,0000,0000,,Does anythin' ever get under your skin?
+Dialogue: 0,0:08:54.19,0:08:57.09,Default,Rika,0000,0000,0000,,U-Um...
+Dialogue: 0,0:08:57.77,0:09:01.12,Default,Rika,0000,0000,0000,,A corner of a map I bought \Nyesterday was folded.
+Dialogue: 0,0:09:01.12,0:09:02.19,Default,Rika,0000,0000,0000,,There's that.
+Dialogue: 0,0:09:02.19,0:09:03.96,Default,Nao,0000,0000,0000,,That's all?
+Dialogue: 0,0:09:04.32,0:09:06.91,Default,Rika,0000,0000,0000,,I try not to dwell on things too much.
+Dialogue: 0,0:09:06.91,0:09:09.73,Default,Nao,0000,0000,0000,,That's very grown-up of you!
+Dialogue: 0,0:09:10.16,0:09:15.70,Default,Rika,0000,0000,0000,,Also, that bookstore doesn't have \Nmany maps in stock in the first place.
+Dialogue: 0,0:09:15.70,0:09:19.32,Default,Rika,0000,0000,0000,,I'm not saying they have\Nto be in love with them, but...
+Dialogue: 0,0:09:20.41,0:09:24.31,Default,Rika,0000,0000,0000,,Also, the travel show I enjoy came to an end.
+Dialogue: 0,0:09:24.31,0:09:26.46,Default,Rika,0000,0000,0000,,Because of a cast member's scandal.
+Dialogue: 0,0:09:26.46,0:09:28.63,Default,Rika,0000,0000,0000,,It's just horrible.
+Dialogue: 0,0:09:29.95,0:09:34.18,Default,Rika,0000,0000,0000,,Also, when I take a walk, there's \Nthis dog that always accosts me.
+Dialogue: 0,0:09:34.18,0:09:35.97,Default,Rika,0000,0000,0000,,It's so scary.
+Dialogue: 0,0:09:35.97,0:09:37.09,Default,Rika,0000,0000,0000,,Also...
+Dialogue: 0,0:09:37.09,0:09:39.60,Default,Nao,0000,0000,0000,,Now you're on a roll!
+Dialogue: 0,0:09:41.03,0:09:42.48,Default,Nao,0000,0000,0000,,Oh, that reminds me.
+Dialogue: 0,0:09:42.85,0:09:46.06,Default,Nao,0000,0000,0000,,You and Taku-chan ain't gettin' married.
+Dialogue: 0,0:09:46.47,0:09:48.85,Default,Nao,0000,0000,0000,,His family told me.
+Dialogue: 0,0:09:49.40,0:09:53.32,Default,Nao,0000,0000,0000,,They said "Taku-chan and Rika-san \Ngot 'em a phony marriage plan."
+Dialogue: 0,0:09:53.65,0:09:57.37,Default,Rika,0000,0000,0000,,That's right. The two of us \Nare just co-conspirators.
+Dialogue: 0,0:09:56.58,0:10:00.33,sign_generic,text,0000,0000,0000,,{\fnGeorgia\b1\bord1\shad2\fs8\c&HFFFFF3&\3c&H9F9242&\4c&H9F9242&\frz357.4\frx352\fry352\pos(567,297)}Natural Water
+Dialogue: 0,0:09:57.87,0:10:00.33,Default,Nao,0000,0000,0000,,There's really nothin' between you, then?
+Dialogue: 0,0:10:00.86,0:10:02.53,Default,Rika,0000,0000,0000,,That's what I'd like to know!
+Dialogue: 0,0:10:03.26,0:10:06.05,Default,Rika,0000,0000,0000,,I'd like Ohara-kun to be clear about things.
+Dialogue: 0,0:10:09.59,0:10:11.21,Default,Nao,0000,0000,0000,,Rika-san?
+Dialogue: 0,0:10:13.22,0:10:16.60,italics,Rika,0000,0000,0000,,He says things that are vaguely suggestive.
+Dialogue: 0,0:10:17.35,0:10:21.06,italics,Rika,0000,0000,0000,,Yet I had no idea he was \Nso close to someone so cute.
+Dialogue: 0,0:10:21.60,0:10:24.81,italics,Rika,0000,0000,0000,,I don't understand human emotion at all.
+Dialogue: 0,0:10:25.16,0:10:27.99,italics,Rika,0000,0000,0000,,Because I've never been close to anyone.
+Dialogue: 0,0:10:28.57,0:10:33.07,italics,Rika,0000,0000,0000,,If there's nothing there, \NI'd like him to come out and say so.
+Dialogue: 0,0:10:38.33,0:10:42.15,Default,Rika,0000,0000,0000,,For starters, are you and Ohara-kun really...
+Dialogue: 0,0:10:44.01,0:10:47.39,italics,Rika,0000,0000,0000,,Wh-What am I trying to say?
+Dialogue: 0,0:10:50.17,0:10:52.80,italics,Rika,0000,0000,0000,,The marriage is a fake plan anyway.
+Dialogue: 0,0:10:52.80,0:10:54.97,italics,Rika,0000,0000,0000,,We're not even in a relationship.
+Dialogue: 0,0:10:54.97,0:10:57.35,italics,Rika,0000,0000,0000,,Me, a coworker, asking Miyama-san
+Dialogue: 0,0:10:57.35,0:11:02.43,italics,Rika,0000,0000,0000,,if she and Ohara-kun are really \Njust childhood friends, would be...
+Dialogue: 0,0:11:02.73,0:11:05.41,Default,Nao,0000,0000,0000,,Rika-san? Rika-san?
+Dialogue: 0,0:11:08.11,0:11:10.44,Default,Rika,0000,0000,0000,,Oh, nothing.
+Dialogue: 0,0:11:12.93,0:11:17.56,Default,Rika,0000,0000,0000,,Has Ohara-kun always been so vague?
+Dialogue: 0,0:11:18.55,0:11:20.58,Default,Nao,0000,0000,0000,,Heavens, no.
+Dialogue: 0,0:11:20.94,0:11:25.50,Default,Nao,0000,0000,0000,,One time, Taku-chan came to \Nthat secret spot I told you about.
+Dialogue: 0,0:11:26.09,0:11:29.25,Default,Nao,0000,0000,0000,,We got so wrapped up in playin' that day,
+Dialogue: 0,0:11:29.70,0:11:32.22,Default,Nao,0000,0000,0000,,it was dark out before we knew it.
+Dialogue: 0,0:11:32.63,0:11:37.63,Default,Nao,0000,0000,0000,,I couldn't tell how to get back home, \Nand I was set to start cryin'.
+Dialogue: 0,0:11:39.26,0:11:44.52,Default,Nao,0000,0000,0000,,That's when Taku-chan \Nshowed me a lightnin' bug.
+Dialogue: 0,0:11:44.85,0:11:46.52,Default,Nao,0000,0000,0000,,It perked me up.
+Dialogue: 0,0:11:55.57,0:11:59.85,Default,Nao,0000,0000,0000,,Thanks to him, we made it \Nback home safe and sound.
+Dialogue: 0,0:12:00.52,0:12:03.95,Default,Nao,0000,0000,0000,,My parents were awful mad after that,
+Dialogue: 0,0:12:04.31,0:12:06.93,Default,Nao,0000,0000,0000,,but Taku-chan stood up for me.
+Dialogue: 0,0:12:08.17,0:12:09.96,Default,Rika,0000,0000,0000,,Oh yeah?
+Dialogue: 0,0:12:09.96,0:12:14.53,Default,Rika,0000,0000,0000,,It's quite hard to imagine that \Nfrom Ohara-kun today.
+Dialogue: 0,0:12:14.53,0:12:18.13,Default,Rika,0000,0000,0000,,Whatever, I guess it doesn't matter.
+Dialogue: 0,0:12:18.59,0:12:21.43,Default,Nao,0000,0000,0000,,Oh, in that case...
+Dialogue: 0,0:12:22.35,0:12:25.68,Default,Nao,0000,0000,0000,,Let's ask him point blank \Nabout what you were saying!
+Dialogue: 0,0:12:25.68,0:12:26.56,Default,Rika,0000,0000,0000,,Huh?
+Dialogue: 0,0:12:26.56,0:12:29.10,Default,Nao,0000,0000,0000,,You want him to be clear \Nabout things, don'tcha?
+Dialogue: 0,0:12:29.10,0:12:30.89,Default,Nao,0000,0000,0000,,Sure you do!
+Dialogue: 0,0:12:30.89,0:12:32.84,Default,Nao,0000,0000,0000,,Best to ask {\i1}him{\i0} about it then.
+Dialogue: 0,0:12:35.37,0:12:39.72,Default,Nao,0000,0000,0000,,Hello, this is Nao. Is this Taku-chan?
+Dialogue: 0,0:12:39.72,0:12:40.91,italics,Rika,0000,0000,0000,,What?!
+Dialogue: 0,0:12:40.91,0:12:43.15,Default,Nao,0000,0000,0000,,Bet you're surprised, huh?
+Dialogue: 0,0:12:43.15,0:12:46.04,Default,Nao,0000,0000,0000,,I'm at Rika's place, drinkin' with her.
+Dialogue: 0,0:12:46.04,0:12:50.37,Default,Nao,0000,0000,0000,,Huh? Didn't I tell ya I was comin' to Tokyo?!
+Dialogue: 0,0:12:50.80,0:12:53.71,Default,Nao,0000,0000,0000,,Taku-chan, get over here right now!
+Dialogue: 0,0:12:54.07,0:12:56.61,Default,Nao,0000,0000,0000,,Rika-san's got a bone to pick with you!
+Dialogue: 0,0:12:57.09,0:12:59.22,Default,Nao,0000,0000,0000,,Get here at light speed, got it?
+Dialogue: 0,0:12:59.22,0:13:00.47,Default,Rika,0000,0000,0000,,U-Uh...
+Dialogue: 0,0:13:00.47,0:13:02.31,Default,Nao,0000,0000,0000,,Huh? The address?
+Dialogue: 0,0:13:02.31,0:13:03.89,Default,Nao,0000,0000,0000,,Figure it out yourself.
+Dialogue: 0,0:13:03.05,0:13:03.89,sign_generic,text (upper left),0000,0000,0000,,{\bord0\c&HC4C4C8&\frz3.916\frx16\fry12\pos(135,90)}Volume
+Dialogue: 0,0:13:03.05,0:13:03.89,sign_generic,text (upper right),0000,0000,0000,,{\bord0\c&HC4C4C8&\frx16\fry12\pos(381,76)\frz5.123}Mute
+Dialogue: 0,0:13:03.05,0:13:03.89,sign_generic,text (middle left),0000,0000,0000,,{\bord0\c&HC4C4C8&\frz3.916\frx16\fry12\pos(166,220)}Contacts
+Dialogue: 0,0:13:03.05,0:13:03.89,sign_generic,text (middle center),0000,0000,0000,,{\bord0\c&HC4C4C8&\frz3.916\frx16\fry12\pos(290,213)}Keypad
+Dialogue: 0,0:13:03.05,0:13:03.89,sign_generic,text (middle right),0000,0000,0000,,{\bord0\c&HC4C4C8&\frz3.916\frx16\fry12\pos(413,206)}Add
+Dialogue: 0,0:13:03.89,0:13:07.48,Default,Nao,0000,0000,0000,,Rika-hyan, Taku-chan's coming over!
+Dialogue: 0,0:13:07.48,0:13:08.96,Default,Rika,0000,0000,0000,,It's too sudden!
+Dialogue: 0,0:13:09.98,0:13:11.60,Default,Rika,0000,0000,0000,,M-Miyama-san?!
+Dialogue: 0,0:13:14.08,0:13:15.23,Default,Rika,0000,0000,0000,,Please wake up.
+Dialogue: 0,0:13:15.23,0:13:17.97,Default,Rika,0000,0000,0000,,You called Ohara-kun, didn't you?!
+Dialogue: 0,0:13:21.37,0:13:25.33,Default,Rika,0000,0000,0000,,Ohara-kun's coming over, then.
+Dialogue: 0,0:13:46.86,0:13:48.77,italics,Takuya,0000,0000,0000,,What's going on?
+Dialogue: 0,0:13:51.77,0:13:54.21,Default,Takuya,0000,0000,0000,,U-Um, it's me, Ohara.
+Dialogue: 0,0:13:54.21,0:13:55.95,Default,Takuya,0000,0000,0000,,I got some strange phone ca—
+Dialogue: 0,0:13:55.95,0:13:57.57,Default,Rika,0000,0000,0000,,Hello...
+Dialogue: 0,0:13:57.57,0:13:59.98,Default,Rika,0000,0000,0000,,I've been waiting for you, Ohara-kun.
+Dialogue: 0,0:14:00.47,0:14:03.32,italics,Takuya,0000,0000,0000,,Something's clearly off here.
+Dialogue: 0,0:14:03.72,0:14:05.94,italics,Takuya,0000,0000,0000,,Is Honjoji-san drunk?
+Dialogue: 0,0:14:08.74,0:14:09.77,Default,Takuya,0000,0000,0000,,Nao?!
+Dialogue: 0,0:14:10.10,0:14:11.60,Default,Takuya,0000,0000,0000,,Hey Nao, wake up!
+Dialogue: 0,0:14:11.60,0:14:13.13,Default,Takuya,0000,0000,0000,,What're you doing?!
+Dialogue: 0,0:14:13.13,0:14:14.58,Default,Takuya,0000,0000,0000,,Come on, wake up!
+Dialogue: 0,0:14:15.71,0:14:18.51,Default,Rika,0000,0000,0000,,Leave her be! She's sleeping.
+Dialogue: 0,0:14:18.51,0:14:19.34,Default,Takuya,0000,0000,0000,,Okay.
+Dialogue: 0,0:14:19.69,0:14:24.09,Default,Rika,0000,0000,0000,,Please have a seat. \NI have something to ask you.
+Dialogue: 0,0:14:24.09,0:14:26.72,Default,Takuya,0000,0000,0000,,S-Sure. What is it?
+Dialogue: 0,0:14:28.38,0:14:32.56,Default,Rika,0000,0000,0000,,That night in Aso, what \Nwere you going to say to me?
+Dialogue: 0,0:14:34.06,0:14:35.85,Default,Takuya,0000,0000,0000,,What are you talking about?
+Dialogue: 0,0:14:35.85,0:14:37.40,Default,Rika,0000,0000,0000,,You don't remember?!
+Dialogue: 0,0:14:37.40,0:14:40.19,Default,Rika,0000,0000,0000,,You know, that sentence you didn't finish.
+Dialogue: 0,0:14:40.94,0:14:43.27,flashback,Takuya,0000,0000,0000,,Uh, that's why I'm...
+Dialogue: 0,0:14:44.22,0:14:46.03,flashback,Takuya,0000,0000,0000,,I'm glad you—
+Dialogue: 0,0:14:46.45,0:14:48.45,Default,Takuya,0000,0000,0000,,Oh, that's right.
+Dialogue: 0,0:14:49.36,0:14:51.93,Default,Rika,0000,0000,0000,,Can you remember the words?!
+Dialogue: 0,0:14:51.93,0:14:54.58,Default,Takuya,0000,0000,0000,,U-Um...
+Dialogue: 0,0:14:57.30,0:14:58.08,Default,Takuya,0000,0000,0000,,Oh.
+Dialogue: 0,0:14:58.08,0:15:01.93,Default,Takuya,0000,0000,0000,,It was "I'm glad you and I \Ngot to take a walk."
+Dialogue: 0,0:15:03.23,0:15:04.99,Default,Rika,0000,0000,0000,,That's all?
+Dialogue: 0,0:15:04.99,0:15:05.98,Default,Takuya,0000,0000,0000,,Yes.
+Dialogue: 0,0:15:10.43,0:15:12.60,italics,Rika,0000,0000,0000,,I'm a fool.
+Dialogue: 0,0:15:12.98,0:15:15.47,italics,Rika,0000,0000,0000,,I imagined all sorts of things.
+Dialogue: 0,0:15:15.98,0:15:18.50,italics,Rika,0000,0000,0000,,Things I wanted it to be.
+Dialogue: 0,0:15:18.50,0:15:22.98,Default,Takuya,0000,0000,0000,,Um, have you been mad \Nrecently because of me?
+Dialogue: 0,0:15:23.58,0:15:25.49,Default,Rika,0000,0000,0000,,I wouldn't say I'm mad.
+Dialogue: 0,0:15:25.86,0:15:30.50,Default,Takuya,0000,0000,0000,,Sorry, I'm not very good at conversation.
+Dialogue: 0,0:15:30.92,0:15:34.37,Default,Takuya,0000,0000,0000,,I always thought I couldn't wait to grow up.
+Dialogue: 0,0:15:35.52,0:15:37.07,Default,Takuya,0000,0000,0000,,When I was little,
+Dialogue: 0,0:15:37.07,0:15:41.59,Default,Takuya,0000,0000,0000,,I thought I'd get good at doing \Nall sorts of things when I was older.
+Dialogue: 0,0:15:42.15,0:15:47.34,Default,Takuya,0000,0000,0000,,But the further I get into adulthood, \Nthe less sense the world seems to make.
+Dialogue: 0,0:15:47.88,0:15:49.51,Default,Rika,0000,0000,0000,,That's right.
+Dialogue: 0,0:15:49.90,0:15:52.30,Default,Rika,0000,0000,0000,,I don't understand human emotions.
+Dialogue: 0,0:15:52.98,0:15:54.98,Default,Rika,0000,0000,0000,,It's the same as with my parents.
+Dialogue: 0,0:15:56.02,0:15:58.64,Default,Rika,0000,0000,0000,,Something I thought was glowing with light
+Dialogue: 0,0:15:59.42,0:16:02.02,Default,Rika,0000,0000,0000,,suddenly goes completely dark.
+Dialogue: 0,0:16:02.02,0:16:06.53,flashback,Ritsu,0000,0000,0000,,Rika-san, as of today \Nit's going to be just you and me.
+Dialogue: 0,0:16:10.31,0:16:13.69,Default,Rika,0000,0000,0000,,I didn't want Hideo-kun \Nto go through the same thing.
+Dialogue: 0,0:16:14.35,0:16:17.98,Default,Rika,0000,0000,0000,,Not that there's anything \NI can do regarding that.
+Dialogue: 0,0:16:19.20,0:16:21.24,Default,Rika,0000,0000,0000,,That's why I have them turned off.
+Dialogue: 0,0:16:21.63,0:16:26.67,Default,Rika,0000,0000,0000,,If I turn off my own feelings, \NI won't be let down.
+Dialogue: 0,0:16:28.42,0:16:30.59,Default,Rika,0000,0000,0000,,And yet I can't seem to!
+Dialogue: 0,0:16:30.59,0:16:34.35,Default,Rika,0000,0000,0000,,It's your fault, Ohara-kun! \NWhy must it be this way?!
+Dialogue: 0,0:16:35.44,0:16:40.05,Default,Rika,0000,0000,0000,,You say strange, wishy-washy things, \Nso they won't turn off.
+Dialogue: 0,0:16:40.05,0:16:42.24,Default,Rika,0000,0000,0000,,They won't turn off at all.
+Dialogue: 0,0:16:42.24,0:16:44.44,Default,Rika,0000,0000,0000,,You and I are just co-conspirators!
+Dialogue: 0,0:16:44.84,0:16:47.82,Default,Rika,0000,0000,0000,,Isn't that right? Be clear about this!
+Dialogue: 0,0:16:47.82,0:16:50.41,Default,Rika,0000,0000,0000,,I want to switch it off!
+Dialogue: 0,0:16:50.41,0:16:52.98,Default,Rika,0000,0000,0000,,What do {\i1}you{\i0} want to do?!
+Dialogue: 0,0:17:10.35,0:17:11.68,Default,Takuya,0000,0000,0000,,I...
+Dialogue: 0,0:17:16.80,0:17:18.93,Default,Takuya,0000,0000,0000,,I want to go out with you.
+Dialogue: 0,0:17:20.56,0:17:22.81,Default,Takuya,0000,0000,0000,,Please be my girlfriend.
+Dialogue: 0,0:17:28.94,0:17:29.82,Default,Rika,0000,0000,0000,,H—
+Dialogue: 0,0:17:30.05,0:17:31.05,Default,Rika,0000,0000,0000,,Hngahh!
+Dialogue: 0,0:17:36.70,0:17:39.58,italics,Rika,0000,0000,0000,,Wh-What just happened?
+Dialogue: 0,0:17:39.58,0:17:41.33,italics,Rika,0000,0000,0000,,Things just went totally bonkers.
+Dialogue: 0,0:17:41.33,0:17:45.09,italics,Rika,0000,0000,0000,,A-A-All I wanted to do was complain a little!
+Dialogue: 0,0:17:45.09,0:17:47.09,italics,Rika,0000,0000,0000,,And suddenly, he's talking about dating!
+Dialogue: 0,0:17:47.09,0:17:49.59,italics,Rika,0000,0000,0000,,I-I-I can't! I could never!
+Dialogue: 0,0:17:49.59,0:17:52.67,italics,Takuya,0000,0000,0000,,I opened my mouth and insanity came out!
+Dialogue: 0,0:17:52.67,0:17:55.95,italics,Takuya,0000,0000,0000,,She already hates me these days, \Nso why'd I go and say that?!
+Dialogue: 0,0:17:55.95,0:17:57.62,italics,Takuya,0000,0000,0000,,Now this whole plan is dead in the water.
+Dialogue: 0,0:17:57.62,0:18:01.13,italics,Takuya,0000,0000,0000,,And I still have to sit across \Nfrom her at work from now on!
+Dialogue: 0,0:18:01.13,0:18:02.35,italics,Takuya,0000,0000,0000,,This is horrible!
+Dialogue: 0,0:18:02.35,0:18:04.88,italics,Rika,0000,0000,0000,,No, there's no way anything \Nlike this could happen.
+Dialogue: 0,0:18:04.88,0:18:05.98,italics,Rika,0000,0000,0000,,This is a hallucination.
+Dialogue: 0,0:18:05.98,0:18:08.36,italics,Rika,0000,0000,0000,,It's a beer-induced dream.
+Dialogue: 0,0:18:08.36,0:18:10.98,italics,Takuya,0000,0000,0000,,This has gotten incredibly embarrassing.
+Dialogue: 0,0:18:10.98,0:18:12.86,italics,Takuya,0000,0000,0000,,Maybe I can pretend I never said it.
+Dialogue: 0,0:18:13.18,0:18:15.82,italics,Takuya,0000,0000,0000,,I could say it's all a joke.
+Dialogue: 0,0:18:17.54,0:18:20.26,italics,Takuya/Rika,0000,0000,0000,,I guess that's being unrealistic.
+Dialogue: 0,0:18:20.68,0:18:22.62,italics,Takuya,0000,0000,0000,,It's not like I can take it back.
+Dialogue: 0,0:18:22.62,0:18:25.25,italics,Rika,0000,0000,0000,,No getting around it, this is reality.
+Dialogue: 0,0:18:29.38,0:18:32.83,italics,Takuya,0000,0000,0000,,U-Uh oh. Honjoji-san is angry.
+Dialogue: 0,0:18:32.83,0:18:34.26,italics,Takuya,0000,0000,0000,,Lethally so.
+Dialogue: 0,0:18:34.26,0:18:37.40,italics,Rika,0000,0000,0000,,Why does he want to go out \Nwith the likes of me?
+Dialogue: 0,0:18:37.40,0:18:39.23,italics,Rika,0000,0000,0000,,I have no idea.
+Dialogue: 0,0:18:39.83,0:18:44.14,italics,Rika,0000,0000,0000,,I have such limited experience \Nwith things like love and dating.
+Dialogue: 0,0:18:44.14,0:18:47.32,italics,Rika,0000,0000,0000,,I can't imagine what it would be like.
+Dialogue: 0,0:18:47.32,0:18:49.08,italics,Rika,0000,0000,0000,,Love and I...
+Dialogue: 0,0:18:53.15,0:18:54.40,flashback,boy,0000,0000,0000,,Honjoji.
+Dialogue: 0,0:18:54.66,0:18:56.29,flashback,boy,0000,0000,0000,,What're you looking at?
+Dialogue: 0,0:18:56.29,0:18:57.83,flashback,grade-school Rika,0000,0000,0000,,Kokura.
+Dialogue: 0,0:18:57.83,0:18:59.53,flashback,boy,0000,0000,0000,,Can I look too?
+Dialogue: 0,0:18:59.53,0:19:00.87,flashback,grade-school Rika,0000,0000,0000,,Sure.
+Dialogue: 0,0:19:06.74,0:19:09.37,flashback,boy,0000,0000,0000,,I'm gonna play outside. Bye-bye.
+Dialogue: 0,0:19:09.37,0:19:11.08,flashback,grade-school Rika,0000,0000,0000,,Bye-bye.
+Dialogue: 0,0:19:12.93,0:19:16.17,flashback,male student library assistant,0000,0000,0000,,Honjoji-san, did you finish \Nthe library assistant newsletter?
+Dialogue: 0,0:19:16.17,0:19:17.34,flashback,junior-high Rika,0000,0000,0000,,Yes.
+Dialogue: 0,0:19:17.34,0:19:21.43,sign_generic,text,0000,0000,0000,,{\b1\bord0\fs10\c&H4B563F&\pos(250,335)\frz9.82}High-Quality Maps
+Dialogue: 0,0:19:21.60,0:19:22.93,italics,Rika,0000,0000,0000,,Ugh.
+Dialogue: 0,0:19:23.49,0:19:25.55,italics,Rika,0000,0000,0000,,No matter how much I look over my own life,
+Dialogue: 0,0:19:25.55,0:19:28.55,italics,Rika,0000,0000,0000,,I can't find any real \Nmixed-gender conversations.
+Dialogue: 0,0:19:28.55,0:19:30.61,italics,Rika,0000,0000,0000,,And they only got scarcer as time went on.
+Dialogue: 0,0:19:31.12,0:19:33.81,italics,Rika,0000,0000,0000,,I was okay with that.
+Dialogue: 0,0:19:33.81,0:19:38.57,italics,Rika,0000,0000,0000,,I mean, I'm human, so it's not like \NI've never imagined love at all.
+Dialogue: 0,0:19:39.49,0:19:44.48,italics,Rika,0000,0000,0000,,But for it to suddenly appear now, \Nso huge and out in the open...
+Dialogue: 0,0:19:44.87,0:19:48.54,italics,Rika,0000,0000,0000,,It isn't something I can handle!
+Dialogue: 0,0:19:50.71,0:19:55.23,italics,Rika,0000,0000,0000,,Ohara-kun, I truly am a boring person.
+Dialogue: 0,0:19:55.23,0:19:57.80,italics,Rika,0000,0000,0000,,I'm sure being with me would disappoint you.
+Dialogue: 0,0:19:57.80,0:20:00.51,italics,Takuya,0000,0000,0000,,Come on, how long will she stay silent?!
+Dialogue: 0,0:20:00.51,0:20:02.01,italics,Takuya,0000,0000,0000,,What is she waiting for?
+Dialogue: 0,0:20:02.53,0:20:05.85,italics,Takuya,0000,0000,0000,,Honjoji-san hasn't budged in ten minutes.
+Dialogue: 0,0:20:05.85,0:20:08.14,italics,Takuya,0000,0000,0000,,Why isn't she responding?
+Dialogue: 0,0:20:08.14,0:20:11.51,italics,Takuya,0000,0000,0000,,Is she just going to ignore what I said?
+Dialogue: 0,0:20:11.51,0:20:14.40,italics,Takuya,0000,0000,0000,,This has to be a no.
+Dialogue: 0,0:20:14.40,0:20:17.90,italics,Rika,0000,0000,0000,,I just can't do it. I'm too scared.
+Dialogue: 0,0:20:17.90,0:20:20.71,italics,Takuya,0000,0000,0000,,What if she actually already \Nhas a boyfriend or something?
+Dialogue: 0,0:20:20.71,0:20:23.25,italics,Takuya,0000,0000,0000,,I didn't think of that possibility.
+Dialogue: 0,0:20:23.25,0:20:25.64,italics,Rika,0000,0000,0000,,Maybe Miyama-san will wake up.
+Dialogue: 0,0:20:25.64,0:20:27.76,italics,Rika,0000,0000,0000,,Isn't there some way out of this?
+Dialogue: 0,0:20:27.76,0:20:29.67,italics,Rika,0000,0000,0000,,I can't stand the tension!
+Dialogue: 0,0:20:29.96,0:20:33.14,italics,Takuya,0000,0000,0000,,Wake up, Nao! \NThat can be my excuse to leave!
+Dialogue: 0,0:20:33.14,0:20:34.92,italics,Takuya,0000,0000,0000,,I can't stand the tension!
+Dialogue: 0,0:20:34.92,0:20:39.01,italics,Rika,0000,0000,0000,,But is that a good idea? \NIs that really what I want?
+Dialogue: 0,0:20:39.43,0:20:44.10,italics,Rika,0000,0000,0000,,He looked so seriously at me \Nwhen he uttered those words.
+Dialogue: 0,0:20:44.65,0:20:48.77,italics,Rika,0000,0000,0000,,I may never experience \Nanything like this moment again.
+Dialogue: 0,0:20:49.68,0:20:54.69,italics,Rika,0000,0000,0000,,Yet here I am, drunk as a skunk. \NTalk about irresponsible.
+Dialogue: 0,0:20:55.23,0:20:59.95,italics,Rika,0000,0000,0000,,I suppose it's how I've let all \Nsorts of opportunities pass me by.
+Dialogue: 0,0:21:01.32,0:21:03.98,flashback,boy,0000,0000,0000,,I'm gonna play outside. Bye-bye.
+Dialogue: 0,0:21:03.98,0:21:05.41,flashback,grade-school Rika,0000,0000,0000,,Bye-bye.
+Dialogue: 0,0:21:05.73,0:21:08.52,italics,Rika,0000,0000,0000,,I've got to say something. Something.
+Dialogue: 0,0:21:08.52,0:21:10.92,italics,Rika,0000,0000,0000,,It can't end with me just saying nothing.
+Dialogue: 0,0:21:11.25,0:21:13.54,italics,Rika,0000,0000,0000,,Um, um...
+Dialogue: 0,0:21:13.90,0:21:15.42,italics,Rika,0000,0000,0000,,What do I say?!
+Dialogue: 0,0:21:15.88,0:21:18.67,italics,Rika,0000,0000,0000,,Just say something! Anything!
+Dialogue: 0,0:21:18.67,0:21:21.59,italics,Takuya,0000,0000,0000,,Please! Say something!
+Dialogue: 0,0:21:21.59,0:21:23.93,italics,Takuya,0000,0000,0000,,How long has she left me hanging?!
+Dialogue: 0,0:21:24.27,0:21:25.42,italics,Takuya,0000,0000,0000,,I'm at my limit.
+Dialogue: 0,0:21:25.42,0:21:28.68,italics,Takuya,0000,0000,0000,,If it's "no," then just say it!
+Dialogue: 0,0:21:29.07,0:21:32.19,italics,Takuya,0000,0000,0000,,Say something, I'm begging you!
+Dialogue: 0,0:21:44.42,0:21:47.21,Default,Nao,0000,0000,0000,,I couldn't eat another bite.
+Dialogue: 0,0:22:03.11,0:22:05.73,italics,Takuya,0000,0000,0000,,Now I've really done it.
+
+ 
